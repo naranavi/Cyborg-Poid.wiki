@@ -1,7 +1,9 @@
 Welcome to the Cyborg-Poid wiki!  
-サイボーグぽいど
+サイボーグぽいど　　
 ======================
-### つけるとサイボーグぽくなれるゴーグルです。###
+### つけるとサイボーグぽくなれるゴーグルです。
+
+[写真](https://www.instagram.com/p/Bba8wD3AgT-/?taken-by=naranavi7 "サイボーグぽい写真")
 
 ### Cyborg-Poidを装着して飲みに行こう！！###
 
