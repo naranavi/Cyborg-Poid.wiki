@@ -1,4 +1,4 @@
-Welcome to the Cyborg-Poid wiki!
+Welcome to the Cyborg-Poid wiki!  
 サイボーグぽいど
 ======================
 ### つけるとサイボーグぽくなれるゴーグルです。###
@@ -7,6 +7,9 @@ Welcome to the Cyborg-Poid wiki!
 
 Wio Node(ESP8266)とシリアルLED、リチウムイオン電池で構成されています。
 wiFiを通じてスマホからLEDの色をコントロールすることができます。
+
+
+まだここまで
 
 ここにプロジェクトの概要を書きます。
 行末にスペースを2つ入れると
