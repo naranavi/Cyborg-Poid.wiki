@@ -1,27 +1,28 @@
-Welcome to the Cyborg-Poid wiki!  
+Cyborg-Poid  
 サイボーグぽいど　　
 ======================
-### つけるとサイボーグぽくなれるゴーグルです。  
-気弱なあなたもつければサイボーグ、鋼鉄の心臓を得れます。  
-インスタ映え間違い無し、みなさんかまってくれます。  
-やぁ、飲み屋で受けます!!（笑）  
+### 装着するとめちゃサイボーグぽくなれます！！   
+インスタ映え！！  
+やぁ、飲み屋で受けます!!ホンマ（笑）  
+### モテます！  
+### モテます！！  
+### モテます！！！  
+### 大事なことなので3回言いました  
+[写真](https://www.instagram.com/p/Bba8wD3AgT-/?taken-by=naranavi7)
 
-[写真](https://www.instagram.com/p/Bba8wD3AgT-/?taken-by=naranavi7 "サイボーグぽい写真")
-
-### Cyborg-Poidを装着して飲みに行こう！！###
-
-Wio Node(ESP8266)とシリアルLED、リチウムイオン電池で構成されています。  
-WiFiを通じてスマホからLEDの色をコントロールすることができます。
+### Cyborg-Poidを装着して飲みに行こう！！
 
 [写真](https://www.instagram.com/p/Bba-Nmcg7Xu/?taken-by=naranavi7)
 
+### システム
+WiFiを通じてスマホからLEDの色をコントロールすることができます。  
 スマホ側のアプリはNishimura氏の「GP Propo WiFi」を使用させていただきました。  
 iOS、Androidに対応  
-[GP Propo WiFi：iOS](https://itunes.apple.com/us/app/gp-propo-wifi/id1189759473?mt=8)  
-[GP Propo WiFi：android](https://play.google.com/store/apps/details?id=net.lipoyang.gppropowifi&hl=ja)  
+[iOS：GP Propo WiFi](https://itunes.apple.com/us/app/gp-propo-wifi/id1189759473?mt=8)  
+[android：GP Propo WiFi](https://play.google.com/store/apps/details?id=net.lipoyang.gppropowifi&hl=ja)  
 
 ### 回路    
-部品：WioNode、リチウムイオン電池、GROVEコネクタ、シリアルLED2個
+部品：WioNode(ESP8266)、リチウムイオン電池、GROVEコネクタ、シリアルLED2個  
 はんだ付けは基本９箇所  
 [結線図](https://www.instagram.com/p/Bbbs9RqgQw6/?taken-by=naranavi7)  
 シリアルLED(WS2812B)に+3.3VとGND、(IO4)信号。
@@ -47,13 +48,13 @@ iOS、Androidに対応
 
 
 ### 問題点  
-いろいろ工夫はしているが掛けるとほとんど前が見えなくなる。　　
+いろいろ工夫はしているが掛けるとほとんど前が見えなくなる。  　　
 [写真](https://www.instagram.com/p/BbbCUmfAWAl/?taken-by=naranavi7)
 
 
 ### 今後  
 ・女子向けに占いモードの追加  
-・皮膚抵抗変化などで感情の表出  
+・皮膚抵抗変化などで感情の表出(サトラレ)  
 ・明滅によるリラクゼーション機能の追加  
 
 ### END 
