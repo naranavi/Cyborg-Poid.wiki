@@ -2,16 +2,29 @@ Welcome to the Cyborg-Poid wiki!
 サイボーグぽいど　　
 ======================
 ### つけるとサイボーグぽくなれるゴーグルです。
+気弱なあなたもつければサイボーグ、鋼鉄の心臓を得れます。
+
+やぁ、飲み屋で受けます!!（笑）
 
 [写真](https://www.instagram.com/p/Bba8wD3AgT-/?taken-by=naranavi7 "サイボーグぽい写真")
 
 ### Cyborg-Poidを装着して飲みに行こう！！###
 
 Wio Node(ESP8266)とシリアルLED、リチウムイオン電池で構成されています。
-wiFiを通じてスマホからLEDの色をコントロールすることができます。
+WiFiを通じてスマホからLEDの色をコントロールすることができます。
+
+[写真](https://www.instagram.com/p/Bba-Nmcg7Xu/?taken-by=naranavi7)
+
+スマホ側のアプリはNishimura氏の「GP Propo WiFi」を使用させていただきました。
+iOS、Androidに対応  
+[GP Propo WiFi：iOS](https://itunes.apple.com/us/app/gp-propo-wifi/id1189759473?mt=8)  
+[GP Propo WiFi：android](https://play.google.com/store/apps/details?id=net.lipoyang.gppropowifi&hl=ja)  
+
+回路
 
 
-まだここまで
+
+・・・・・まだここまで
 
 ここにプロジェクトの概要を書きます。
 行末にスペースを2つ入れると
